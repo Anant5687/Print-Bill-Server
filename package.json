@@ -1,0 +1,22 @@
+{
+  "name": "printer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "print-server.js",
+  "scripts": {
+    "start": "node print-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "esc-pos-printer": "^1.0.11",
+    "escpos": "^3.0.0-alpha.6",
+    "escpos-usb": "^3.0.0-alpha.4",
+    "express": "^5.2.1"
+  }
+}
